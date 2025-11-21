@@ -1,0 +1,92 @@
+# .gitignore para projetos .NET (inclui recomendações para uso com VS Code)
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+[Rr]elease/
+[Dd]ebug/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code - ignore tudo, mas permitir alguns ficheiros de configuração úteis
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+
+# ASP.NET / Secrets / config de desenvolvimento
+appsettings.*.json
+secrets.json
+UserSecrets/
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Logs, caches e bases de dados temporárias
+*.log
+*.cache
+*.vsix
+*.db
+*.dbmdl
+
+# Generated files
+*.g.cs
+*.Designer.cs
+*.Generated.cs
+
+# DotCover, ReSharper, Code Analysis
+*.dotCover
+_ReSharper*/
+*.DotSettings.user
+
+# MonoDevelop / Xamarin
+*.userprefs
+
+# OS files
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# Executables / compiled files (por precaução, normalmente ficam em bin/)
+*.exe
+*.dll
+*.pdb
+*.class
+*.so
+*.dylib
+
+# Node (se estiver combinando com front-ends no mesmo repositório)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Rider caches, IDE backups
+.cache/
+.idea/
+
+# Ignore pacote de publicação local
+publish/
+artifacts/
